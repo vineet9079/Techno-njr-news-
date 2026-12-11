@@ -1,8 +1,22 @@
 {
   "name": "techno-njr-news-v9",
   "private": true,
-  "version": "9.0.0",
+  "version": "9.1.0",
   "type": "module",
-  "scripts": {"dev": "vite --host 0.0.0.0", "build": "vite build", "preview": "vite preview --host 0.0.0.0"},
-  "dependencies": {"@vitejs/plugin-react":"latest", "vite":"latest", "react":"latest", "react-dom":"latest", "lucide-react":"^0.468.0", "framer-motion":"^11.15.0"}
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "framer-motion": "11.15.0",
+    "lucide-react": "0.468.0",
+    "pdfjs-dist": "4.10.38",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-pageflip": "2.0.3",
+    "vite": "5.4.21"
+  },
+  "devDependencies": {}
 }
