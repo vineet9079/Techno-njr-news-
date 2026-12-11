@@ -1,35 +1,49 @@
-# TECHNO NJR NEWS — V9.1
+# TECHNO NJR NEWS — V9.2
 
-A fresh React + Vite frontend prototype for the TECHNO NJR campus media portal.
-
-## Brand and design direction
-- Uses the supplied official TN / TECHNO NJR NEWS logo asset in `public/techno-njr-news-logo.png`.
-- Editorial palette: Terracotta Rust `#BD4221`, Midnight Navy `#0F172A`, Heritage Gold `#C27829`, Campus Ivory `#FAF8F4`, Warm Sand `#F3EFE9`.
-- Homepage follows the supplied editorial reference: masthead, breaking-news strip, lead story, latest news, spotlight, Tech Radar, Campus Voice, polls, magazine, events and contribution callout.
-- Public navigation includes a slide-out Explore sidebar; Publishing Studio uses grouped newsroom navigation.
+A React + Vite campus media portal prototype built around the supplied official TN logo and the supplied editorial website reference.
 
 ## Run locally
+
+Requires Node.js 20 or newer.
+
 ```bash
 npm install
 npm run dev
 ```
 
 Production build:
+
 ```bash
 npm run build
+npm run preview
 ```
 
-Vite output is `dist/`.
+Vite writes the production site to `dist/`. For Render Static Site use build command `npm install && npm run build`, publish directory `dist`, and a rewrite from `/*` to `/index.html` for client-side routes if required.
 
-## Included portal areas
-Home, Campus News, Tech Radar, Techno Achievements, Digital Magazine Library, Campus Voice, Campus Polls, Student Leaderboard, Campus Calendar, Alumni Corner, Weekly Digest, Audio News, Games Zone, Technical Problem Statements, FAQs, Bookmarks, Reading History, Publishing Studio, Editorial Dashboard, Display & Automation, Smart Document Studio, Media Editing Studio, 3D Flipbook Studio PRO, Magazine Library and Analytics.
+## Brand and design
 
-## PDF flipbook
-The reader uses PDF.js to render uploaded PDF pages in-browser and `react-pageflip` for page-turn animation, page curl/shadows, page navigation, desktop spreads, single-page layout, zoom, fullscreen and original PDF download. The Studio includes a page manager and local page reordering controls. Browser-local drafts are demonstrations; persistent publication storage and public delivery require a backend.
+- Official user-supplied `public/techno-njr-news-logo.png` is the only site logo.
+- Palette: Terracotta Rust `#BD4221`, Midnight Navy `#0F172A`, Heritage Gold `#C27829`, Campus Ivory `#FAF8F4`, Warm Sand `#F3EFE9`.
+- Editorial masthead, breaking-news strip, serif headlines, image-led story layouts, restrained card treatments, dark footer and responsive Explore drawer.
+- The Explore drawer is available from the public masthead and contains all public modules and Publishing Studio links.
+- Remote editorial images have a local branded fallback to prevent broken-image boxes. For a final production release, replace sample image URLs with approved campus photographs in `public/`.
 
-## Important prototype boundaries
-- Frontend interactions are local/demo state; they are not secure authentication or a shared database.
-- Production role enforcement must happen on the backend, not only by hiding controls.
-- AI screening is decision support only. Human editors must make publication decisions; detector scores must not be treated as proof or the sole basis for rejection.
-- DOCX/PPTX editing, advanced PDF editing/annotations, media encoding/export, TTS, email notifications, translation and cloud publication need their respective production services.
-- Original uploads should be retained with access controls and revision history in production.
+## Public portal modules
+
+Home, Campus News, Tech Radar, Techno Achievements, Digital Magazine Library, Campus Voice, Campus Polls, Student Leaderboard, Campus Calendar, Alumni Corner, Weekly Digest, Audio News, English/Hindi interface preview, Games Zone, Technical Problem Statements, FAQs, Bookmarks and Reading History.
+
+## Publishing Studio workspaces
+
+Editorial overview, Content Desk, Display & Automation, Smart Document Studio, Media Editing Studio, 3D Flipbook Studio PRO, Submissions & Review, Magazine Library and Analytics.
+
+## Flipbook
+
+PDF.js renders imported PDF pages in the browser and `react-pageflip` provides page-turn animation and shadows. The workspace includes page navigation, automatic turning, zoom, fullscreen, original PDF download and local page-order controls.
+
+## Prototype boundaries — read before publishing
+
+This is a frontend prototype, not a production backend. Browser-local bookmarks, history, sample polls, demo submissions, preview roles, editorial settings and sample analytics are not shared across users. A production release still needs secure authentication, server-enforced permissions, database and object storage, editorial audit history, email/notification services, real TTS and translation services, document editing/conversion services, media rendering/export infrastructure, and publication APIs. DOCX/PPTX/PDF editing controls and media timeline controls must not be represented as full-fidelity editing until their respective engines are integrated. AI screening, if added, must be advisory only; human editors make publication decisions.
+
+## Deployment safety
+
+Do not run `npm audit fix --force` as a blind build fix. Review dependency advisories and test upgrades separately.

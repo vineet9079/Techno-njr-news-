@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="TECHNO NJR editorial image placeholder">
+ <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101b31"/><stop offset="1" stop-color="#34465b"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".08"/></pattern></defs>
+ <rect width="1200" height="760" fill="url(#bg)"/><rect width="1200" height="760" fill="url(#grid)"/>
+ <circle cx="930" cy="170" r="260" fill="#bd4221" opacity=".22"/><circle cx="180" cy="680" r="300" fill="#c27829" opacity=".15"/>
+ <path d="M0 610L260 430l170 120 210-210 210 180 170-130 180 120v250H0Z" fill="#0b1426" opacity=".55"/>
+ <g fill="none" stroke="#f3c59f" stroke-opacity=".7" stroke-width="3"><path d="M90 105h180M90 125h110M1010 620h110M1070 600v40"/></g>
+ <text x="90" y="250" fill="#f3c59f" font-family="Arial,sans-serif" font-size="24" letter-spacing="8">TECHNO NJR NEWS</text>
+ <text x="90" y="335" fill="#fffaf3" font-family="Georgia,serif" font-size="66">The campus,</text><text x="90" y="410" fill="#fffaf3" font-family="Georgia,serif" font-size="66">in focus.</text>
+ <path d="M90 455h140" stroke="#bd4221" stroke-width="8"/><text x="90" y="510" fill="#d9e0e8" font-family="Arial,sans-serif" font-size="20" letter-spacing="3">CAMPUS STORIES · IDEAS · PEOPLE</text>
+</svg>
