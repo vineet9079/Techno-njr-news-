@@ -1,39 +1,23 @@
-# TECHNO NJR NEWS V9 — Complete Campus News & Digital Publishing Platform
+# TECHNO NJR NEWS — V9
 
-A complete, responsive React + Vite frontend prototype for **TECHNO NJR NEWS** (Techno India NJR Institute of Technology, Udaipur).
+A fresh React + Vite client-demo prototype for a campus news, community and digital publishing portal.
 
-## Quick Start
+## Run locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-To create a production build:
+## Production build
 
 ```bash
 npm run build
-npm run preview
 ```
+Publish the `dist` directory as a Render **Static Site**. Build command: `npm install && npm run build`. Publish directory: `dist`.
 
-## Included Modules
-
-### Public Editorial Portal
-- **Home Dashboard**: Branded editorial masthead, moving Breaking News ticker, Framer Motion full-card Visual News Carousel, Latest & Popular stories, Campus Announcements, Rotating Spotlights, Tech Radar, Campus Voice, Active Poll, Digital Magazine preview, and Upcoming Events.
-- **Campus News & Article Reader**: Search, department/category filters, English/Hindi toggle, built-in Audio News reader, and automatic Reading History tracking.
-- **Tech Radar & Techno Achievements**: Filtered technical explainers and campus honour roll.
-- **Digital Magazine Library**: Interactive 3D Flipbook reader (`react-pageflip`) with realistic page curl, double-page desktop spreads, single-page mobile mode, zoom, fullscreen, bookmarks, thumbnails, automatic playback, and original procedural Web Audio page-turn sound.
-- **Campus Voice, Polls, Calendar, Alumni Corner, Weekly Digest, Audio News, My Reading Space, Games Zone, FAQs & Help, Technical Problem Statements, Leaderboard, About, and Simulated Login/Role Switcher**.
-
-### Publishing Studio Control Room (`/studio`)
-- **Editorial Dashboard & Article Manager**: Full CRUD for articles with English/Hindi fields, breaking/featured flags, and LocalStorage persistence.
-- **9-Stage Editorial Workflow & Screening Queue**: Draft → Submitted → Screening → Under Review → Revision Requested → Approved → Scheduled → Published → Archived, with advisory screening stages and mandatory human editorial decision.
-- **3D Flipbook Studio PRO**: 3-panel workspace (Page Manager with drag-and-drop reordering, Live 3D Preview, Design & Properties inspector), **real PDF.js PDF import**, image-page import, deterministic local Auto Magazine Generator (labelled as simulated AI), and live publishing into the public Digital Magazine Library.
-- **Media Editing Studio (Premiere-inspired)**: Project Media Bin, Source & Program Canvas Monitors, Multi-track Timeline (V1, V2, T1, A1), clip splitting/trimming/deleting, Undo/Redo, color & transform inspector, lower-third & headline graphics, and browser-native Canvas `MediaRecorder` WebM export.
-- **Smart Document Studio**: Format-aware workspace for DOCX/MD/TXT, PDF (PDF.js zoom/rotate/reorder/annotate), PPTX slides, and Image optimizer, plus Version History & Smart Layout tools.
-- **Display & Automation Control Centre**: Live toggles for homepage sections, ticker speed, carousel interval, announcement popups, scheduling, and live homepage preview.
-- **Analytics**: Interactive Recharts dashboards.
-
-## Brand Assets
-- Real logo and campus photographs are located in `public/images/`.
-- Non-campus editorial graphics use clearly labelled SVG placeholders in `public/images/placeholders/`.
+## Prototype notes
+- Content, votes, bookmarks, role selection, homepage display settings and editorial actions are local browser prototype state.
+- Authentication, role permissions, email delivery, AI screening, persistent multi-user storage and production publishing require a backend/API integration.
+- AI screening is represented as an advisory demo only and must never be used as the sole basis for editorial decisions.
+- The flipbook includes a CSS 3D page-turn prototype. PDF upload is accepted for the document workflow; full fidelity PDF page rasterization and server-side magazine processing are production integration tasks.
